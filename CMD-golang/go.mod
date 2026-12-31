@@ -1,6 +1,6 @@
 module cmdgolang
 
-go 1.21.0
+go 1.25.0
 
 require github.com/rivo/tview v0.0.0-20231102080820-4a0d5ff00559
 
@@ -15,5 +15,5 @@ require (
 	github.com/rivo/uniseg v0.4.4 // indirect
 	golang.org/x/sys v0.13.0 // indirect
 	golang.org/x/term v0.13.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
